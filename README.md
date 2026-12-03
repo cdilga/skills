@@ -59,6 +59,9 @@ Generate sound effects, foley, and music via the [Suno API](https://suno.com). C
 ### looping-video
 Create seamlessly looping, tripod-stable video from handheld footage using `ffmpeg` and `vidstab`. Good for hero section backgrounds and cinemagraphs.
 
+### ai-film-pipeline
+End-to-end, high-level process for a short AI film with dialogue: script and cast, likeness stills, video renders on rented GPUs, automated clip checks, cut, 4K upscale, subtitles and dubs in many languages, and delivery (stream, downloads, disc). Heavy on what to script early and how not to waste time and money on rented GPUs. Detail in `references/` (pitfalls, tooling to build, measured numbers).
+
 ## Adding your own skills
 
 Each skill is a directory with a `SKILL.md`:
